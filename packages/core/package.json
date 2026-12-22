@@ -45,7 +45,7 @@
     "file-type": "^10.4.0",
     "firebase-admin": "^8.6.1",
     "formidable": "1.2.6",
-    "handlebars": "^4.7.3",
+    "handlebars": "^4.7.10",
     "helmet": "^3.23.3",
     "json2csv": "^5.0.1",
     "node-schedule": "^1.2.5",
